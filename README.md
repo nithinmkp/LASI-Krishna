@@ -31,14 +31,13 @@ LASI-Krishna
 ├── Data/
 │   ├── raw/
 │   ├── clean/
-├── LASI-Krishna.Rproj
+├── lasi-Krishna.Rproj
 ├── renv.lock
 ├── README.md
 ├── .gitignore
 ├── .here
 ├── Plus
 ├── lasi-krishna.stpr
-
 ```
 
 ---
